@@ -1,0 +1,65 @@
+/* Background */
+.stApp {
+    background: linear-gradient(135deg, #334462, #1d2f43);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Sidebar */
+section[data-testid="stSidebar"] {
+    background-color: #98abcb;
+}
+
+section[data-testid="stSidebar"] * {
+    color: rgb(54, 29, 68);
+}
+
+/* Text Input */
+.stTextInput input {
+    background-color: #2D3748;
+    color: white;
+    border-radius: 10px;
+    border: 2px solid #00E5FF;
+}
+
+/* Selectbox */
+.stSelectbox div[data-baseweb="select"] {
+    background-color: #2D3748;
+    border-radius: 10px;
+}
+
+/* DataFrame */
+[data-testid="stDataFrame"] {
+    border-radius: 15px;
+    overflow: hidden;
+    border: 2px solid #00E5FF;
+}
+
+/* Info box */
+.stAlert {
+    border-radius: 12px;
+}
+
+/* Movie Details Card */
+.movie-card {
+    background: #1F2937;
+    padding: 20px;
+    border-radius: 15px;
+    border-left: 5px solid #FFD700;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+    margin-top: 20px;
+}
+
+/* Footer */
+footer {
+    visibility: hidden;
+}
+
+/* Hide Streamlit Menu */
+#MainMenu {
+    visibility: hidden;
+}
+
+header {
+    visibility: hidden;
+}
