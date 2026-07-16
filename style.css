@@ -7,11 +7,11 @@
 
 /* Sidebar */
 section[data-testid="stSidebar"] {
-    background-color: white;
+     background: linear-gradient(135deg, #334462, #1d2f43);
 }
 
 section[data-testid="stSidebar"] * {
-    color: rgb(54, 29, 68);
+    color: white;
 }
 
 /* Text Input */
