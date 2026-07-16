@@ -7,7 +7,7 @@
 
 /* Sidebar */
 section[data-testid="stSidebar"] {
-    background-color: #98abcb;
+    background-color: white;
 }
 
 section[data-testid="stSidebar"] * {
